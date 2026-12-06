@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warenkorb &amp; Kasse – Laternwerk</title>
+<meta name="description" content="Warenkorb und Testkasse des Laternwerk-Shops.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/DMSans-var.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<div id="cookie-banner" class="cookie-banner" role="region" aria-labelledby="cookie-title" hidden>
+  <div class="wrap">
+    <h2 id="cookie-title">Cookies &amp; lokale Speicherung</h2>
+    <p>Wir speichern nur, was für Warenkorb, Spielstand und Ihre Auswahl hier technisch nötig ist. Mit Ihrer Einwilligung nutzen wir zusätzlich eine datensparsame, selbst gehostete Statistik (Matomo), um die Website zu verbessern. Sie können Ihre Wahl jederzeit über „Cookie-Einstellungen“ in der Fußzeile ändern. Mehr dazu in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+    <div id="cookie-options" class="cookie-options" hidden>
+      <div class="check"><input type="checkbox" id="consent-notwendig" checked disabled><label for="consent-notwendig"><strong>Notwendig</strong> – Warenkorb, Spielstand, Speicherung dieser Auswahl (immer aktiv)</label></div>
+      <div class="check"><input type="checkbox" id="consent-statistik"><label for="consent-statistik"><strong>Statistik</strong> – Matomo, selbst gehostet, IP-Adressen gekürzt, keine Weitergabe an Dritte</label></div>
+      <button type="button" class="btn btn-ghost" data-consent="save">Auswahl speichern</button>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn" data-consent="all">Alle akzeptieren</button>
+      <button type="button" class="btn" data-consent="necessary">Nur notwendige</button>
+      <button type="button" class="btn btn-ghost" data-consent="details" aria-expanded="false" aria-controls="cookie-options">Einstellungen</button>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Laternwerk – zur Startseite"><svg class="logo-svg" viewBox="0 0 333 64" aria-hidden="true" focusable="false"><g><path d="M44 27 L64 18 L64 42 L44 33 Z" fill="#F2B33D" opacity=".45"/>
+<circle cx="32" cy="7" r="4" fill="none" stroke="currentColor" stroke-width="3"/>
+<path d="M24 11 H40 L46 17 H18 Z" fill="currentColor"/>
+<path d="M21 19 H43 L40 45 H24 Z" fill="#F2B33D" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+<path d="M32 23 L36.5 32 L32 41 L27.5 32 Z" fill="#FFF8E7"/>
+<line x1="32" y1="19" x2="32" y2="23" stroke="currentColor" stroke-width="2"/>
+<rect x="19" y="45" width="26" height="6" rx="1.5" fill="currentColor"/>
+<rect x="24" y="51" width="16" height="4" rx="1" fill="currentColor"/></g><path d="M97.90260400390625 36.6865771484375H101.64269799804687V46.0H79.59863354492188V42.84659057617188L83.54394360351563 41.702574462890624L82.82526440429687 42.90526708984375V18.2800537109375L83.54394360351563 19.482746337890628L79.59863354492188 18.397393310546878V15.243983886718752L92.666716796875 15.023983886718753V18.177393310546876L88.4720859375 19.482746337890628L89.13209667968749 18.2800537109375V42.45057446289063L88.14940942382813 41.467887207031254H97.77060937499999L96.89059326171875 42.47990869140625Z M123.76885607558778 42.8671584267194 122.9152454405625 41.62634102395078 126.71683673917819 42.81435552625796V45.97360096682048L118.99037969676993 46.334403867281914L118.18076906174467 42.14560580092287L118.60317292902658 42.27760580092288Q116.86958163041089 44.398403867281914 114.783987914744 45.46320435069215Q112.69839419907711 46.5280048341024 110.52478839815424 46.5280048341024Q107.70877389584706 46.5280048341024 105.85637244561634 44.715197099538564Q104.00397099538563 42.90238936497473 104.00397099538563 39.54078839815425Q104.00397099538563 37.041591298615685 105.08637002856514 35.56758888156449Q106.16876906174467 34.093586464513294 108.22797341243682 33.42478356405186Q110.28717776312898 32.75598066359042 113.25279323225664 32.75598066359042H118.02236036036035L117.60875939353987 33.22237969676994V30.318428037793893Q117.60875939353987 28.2768415732806 116.61437002856513 27.39244737420347Q115.61998066359041 26.508053175126346 113.71919226543616 26.508053175126346Q112.79520193364095 26.508053175126346 111.73481015161502 26.67525027466491Q110.67441836958909 26.842447374203473 109.46002900461436 27.220841573280598L110.09362997143484 26.534437705998684L109.52162513733245 30.13362030323006H105.66717292902658L105.31517292902657 23.683187431333774Q108.29838936497472 22.829586464513294 110.79320193364094 22.402785981103058Q113.28801450230718 21.975985497692818 115.364822236871 21.975985497692818Q119.46564447374203 21.975985497692818 121.61725027466491 23.727192265436173Q123.76885607558778 25.478399033179524 123.76885607558778 29.192009668204793ZM110.19046671061304 38.93357196220611Q110.19046671061304 40.56155745989892 110.96485849263897 41.33155020874533Q111.7392502746649 42.10154295759174 112.91843770599867 42.10154295759174Q114.04482223687101 42.10154295759174 115.36040145023071 41.41075455943749Q116.67598066359041 40.71996616128324 117.87275939353987 39.54078356405186L117.60875939353987 40.58798066359042V35.572004834102394L118.03996132718083 36.02960580092287H114.25600966820478Q111.96804350692155 36.02960580092287 111.07925510876728 36.733596132718084Q110.19046671061304 37.437586464513295 110.19046671061304 38.93357196220611Z M137.0773557128906 46.52800805664062Q134.07064697265625 46.52800805664062 132.5012979736328 44.70198388671875Q130.93194897460936 42.87595971679688 130.93194897460936 39.26791674804687V25.7894013671875L131.73863085937498 26.596083251953125H127.51464965820311V23.31066845703125L131.82663354492186 22.269310058593753L130.93194897460936 23.34V17.34132080078125L137.1214443359375 16.241288574218753V23.34L136.46143359375 22.50398388671875H143.17875708007813L143.0614228515625 26.596083251953125H136.46143359375L137.1214443359375 25.7894013671875V38.431895263671876Q137.1214443359375 40.3092294921875 137.7374376220703 41.1452294921875Q138.3534309082031 41.9812294921875 139.60009399414062 41.9812294921875Q140.30408862304685 41.9812294921875 141.15475036621092 41.74656506347657Q142.005412109375 41.511900634765624 143.01740942382813 41.11590600585937L144.17610205078125 44.48932080078125Q140.4653986816406 46.52800805664062 137.0773557128906 46.52800805664062Z M156.70719709953855 46.5280048341024Q153.51278839815424 46.5280048341024 151.09718259723138 45.17720435069216Q148.6815767963085 43.82640386728192 147.33957437925727 41.182002417051194Q145.99757196220608 38.53760096682048 145.99757196220608 34.68319709953856Q145.99757196220608 30.723192265436168 147.40997582948802 27.88518984838497Q148.82237969676993 25.047187431333775 151.42278598110306 23.511586464513297Q154.02319226543617 21.975985497692818 157.56080290046143 21.975985497692818Q160.98401450230716 21.975985497692818 163.13562030323004 23.331187431333774Q165.28722610415292 24.686389364974733 166.30362755438364 27.040391782025928Q167.32002900461436 29.394394199077126 167.32002900461436 32.37759613271808Q167.32002900461436 33.108004834102395 167.25842803779386 33.84721401889695Q167.1968270709734 34.586423203691496 167.05602417051196 35.440029004614374H150.96085607558777V31.805596132718087H161.75835069215555L160.97512942210503 32.35121160184575Q161.019129422105 30.600014502307186 160.65833618984837 29.262423203691498Q160.29754295759173 27.92483190507581 159.42635794330914 27.17244012304988Q158.55517292902658 26.42004834102395 157.05039419907712 26.42004834102395Q155.3344135354867 26.42004834102395 154.29603142166556 27.418841573280595Q153.25764930784442 28.417634805537244 152.7912599428697 30.08081981981982Q152.32487057789496 31.744004834102395 152.32487057789496 33.79437969676994Q152.32487057789496 36.14396132718084 152.89686090969016 37.987552625796525Q153.46885124148537 39.83114392441222 154.76683915622937 40.90034102395078Q156.0648270709734 41.96953812348934 158.18562030323005 41.96953812348934Q159.6464135354867 41.96953812348934 161.39320676774332 41.41514150736102Q163.14 40.8607448912327 165.01439419907712 39.76955262579653L167.0824232036915 43.03439903317952Q164.53041836958909 44.803201933640956 161.88601208525597 45.66560338387168Q159.24160580092285 46.5280048341024 156.70719709953855 46.5280048341024Z M170.06264428710938 46.0V42.84659057617188L173.59728857421874 41.81991137695312L172.9959462890625 42.758595947265626V25.86272216796875L173.68529125976562 26.889409423828127L170.06264428710938 25.804061767578126V22.65065234375L177.7920725097656 22.283981201171876L178.56942285156248 26.463973144531252L177.77740405273437 26.2733046875Q179.78674096679686 24.2053046875 181.7080751953125 23.090640258789065Q183.62940942382812 21.975975830078127 185.82940673828125 21.975975830078127Q187.23740673828124 21.975975830078127 188.82140942382813 22.415975830078125L188.45473828125 30.424088623046877H184.84665234374998L184.21597851562498 25.789404052734376L184.78798925781248 26.992096679687503Q184.53866040039063 26.904096679687502 184.25266442871094 26.8600966796875Q183.96666845703123 26.8160966796875 183.68800537109374 26.8160966796875Q182.32402954101562 26.8160966796875 180.98938256835936 27.65941748046875Q179.65473559570313 28.50273828125 178.6574309082031 29.793379882812502L179.156107421875 28.1360107421875V42.758595947265626L178.43742822265625 41.81991137695312L182.82273828125 42.84659057617188V46.0Z M190.74264428710939 46.0V42.84659057617188L194.42395971679687 41.76124291992188L193.6759462890625 42.67059326171875V25.892056396484374L194.42395971679687 26.889409423828127L190.74264428710939 25.804061767578126V22.65065234375L198.4720725097656 22.283981201171876L199.24942285156249 26.493307373046875L198.45740405273438 26.214636230468752Q200.59873559570312 24.058641601562503 202.9747342529297 23.017308715820313Q205.35073291015624 21.975975830078127 207.50673291015624 21.975975830078127Q210.4694013671875 21.975975830078127 212.44940539550782 23.83864697265625Q214.42940942382813 25.701318115234375 214.40007788085939 29.51465771484375V42.67059326171875L213.82806982421874 41.7905771484375L217.3333798828125 42.84659057617188V46.0H205.59995703125V42.84659057617188L208.95859594726562 41.84924560546875L208.23991674804688 42.78793017578125V30.820024169921876Q208.23991674804688 28.66405908203125 207.30126843261718 27.659409423828127Q206.3626201171875 26.654759765625002 204.82265234375 26.654759765625002Q203.6200107421875 26.654759765625002 202.21204162597655 27.307412109375Q200.80407250976563 27.960064453125 199.42543359375 29.265363769531252L199.836107421875 28.341350341796876V42.78793017578125L199.26409936523436 41.878579833984375L202.47606713867188 42.84659057617188V46.0Z M245.21472216796877 22.679986572265626 254.5720859375 22.313315429687503V25.466724853515625L251.82943896484375 26.346732910156252L252.6361181640625 25.686724853515628L247.0628134765625 46.088H240.40397583007814L235.63736645507814 27.168112792968753L236.82539599609376 27.197447021484376L231.47210742187502 46.088H224.81326977539064L219.62130468750001 25.921398681640625L220.28131274414065 26.50806982421875L217.59733422851565 25.833395996093753V22.679986572265626L228.01072485351563 22.313315429687503V25.466724853515625L224.79877319335938 26.332067138671878L225.42945239257813 25.833395996093753L229.14004833984376 42.391906005859376H228.14268994140627L233.3639812011719 22.650655029296875L239.67080004882814 22.298649658203125L244.49608056640625 42.62657983398437H243.57205908203127L247.63466040039063 25.965398681640625L248.1920026855469 26.566740966796875L245.21472216796877 25.833395996093753Z M266.5311970995386 46.5280048341024Q263.3367883981542 46.5280048341024 260.92118259723134 45.17720435069216Q258.5055767963085 43.82640386728192 257.1635743792573 41.182002417051194Q255.8215719622061 38.53760096682048 255.8215719622061 34.68319709953856Q255.8215719622061 30.723192265436168 257.23397582948803 27.88518984838497Q258.64637969676994 25.047187431333775 261.246785981103 23.511586464513297Q263.84719226543615 21.975985497692818 267.3848029004614 21.975985497692818Q270.8080145023072 21.975985497692818 272.95962030323005 23.331187431333774Q275.11122610415293 24.686389364974733 276.12762755438365 27.040391782025928Q277.14402900461437 29.394394199077126 277.14402900461437 32.37759613271808Q277.14402900461437 33.108004834102395 277.0824280377939 33.84721401889695Q277.0208270709734 34.586423203691496 276.88002417051194 35.440029004614374H260.78485607558775V31.805596132718087H271.58235069215556L270.799129422105 32.35121160184575Q270.84312942210505 30.600014502307186 270.4823361898484 29.262423203691498Q270.1215429575917 27.92483190507581 269.25035794330915 27.17244012304988Q268.3791729290266 26.42004834102395 266.87439419907713 26.42004834102395Q265.1584135354867 26.42004834102395 264.12003142166554 27.418841573280595Q263.08164930784443 28.417634805537244 262.61525994286967 30.08081981981982Q262.14887057789497 31.744004834102395 262.14887057789497 33.79437969676994Q262.14887057789497 36.14396132718084 262.72086090969015 37.987552625796525Q263.2928512414854 39.83114392441222 264.59083915622944 40.90034102395078Q265.88882707097343 41.96953812348934 268.00962030323007 41.96953812348934Q269.4704135354867 41.96953812348934 271.2172067677434 41.41514150736102Q272.964 40.8607448912327 274.83839419907713 39.76955262579653L276.9064232036915 43.03439903317952Q274.3544183695891 44.803201933640956 271.710012085256 45.66560338387168Q269.06560580092287 46.5280048341024 266.5311970995386 46.5280048341024Z M279.8866442871094 46.0V42.84659057617188L283.42128857421875 41.81991137695312L282.8199462890625 42.758595947265626V25.86272216796875L283.50929125976563 26.889409423828127L279.8866442871094 25.804061767578126V22.65065234375L287.6160725097656 22.283981201171876L288.3934228515625 26.463973144531252L287.6014040527344 26.2733046875Q289.61074096679687 24.2053046875 291.5320751953125 23.090640258789065Q293.45340942382813 21.975975830078127 295.65340673828126 21.975975830078127Q297.0614067382813 21.975975830078127 298.64540942382814 22.415975830078125L298.27873828125 30.424088623046877H294.67065234375L294.039978515625 25.789404052734376L294.6119892578125 26.992096679687503Q294.3626604003906 26.904096679687502 294.07666442871096 26.8600966796875Q293.79066845703124 26.8160966796875 293.5120053710938 26.8160966796875Q292.1480295410156 26.8160966796875 290.8133825683594 27.65941748046875Q289.47873559570314 28.50273828125 288.48143090820315 29.793379882812502L288.980107421875 28.1360107421875V42.758595947265626L288.26142822265626 41.81991137695312L292.64673828125 42.84659057617188V46.0Z M299.9653100585938 46.0V42.84659057617188L303.64662548828124 41.76124291992188L302.8986120605469 42.90526708984375V15.537395996093753L303.353283203125 16.241406738281253L299.9653100585938 15.27339599609375V12.119986572265624L309.0587731933594 11.753315429687504V31.993302001953126L308.0467517089844 31.098617431640626H313.67872485351563L312.18268994140624 31.802630859375L316.127978515625 25.760056396484377L316.58265502929686 26.420067138671875L313.50268725585937 25.818730224609375V22.679986572265626L324.20941748046874 22.313315429687503V25.45205908203125L320.54276782226566 26.302730224609377L322.18547119140624 25.349377197265625L316.80280541992187 33.386673828125L316.87614501953124 31.8026416015625L322.6840993652344 42.743932861328126L321.77475170898435 41.9372509765625L325.1040671386719 42.86125634765625V46.0H317.9759677734375L312.3733583984375 34.78004565429688L313.28270605468754 35.190716796875H308.0467517089844L309.0587731933594 34.765379882812496V42.90526708984375L308.4280966796875 41.73190869140625L311.8454040527344 42.84659057617188V46.0Z" fill="currentColor"/></svg></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul><li><a href="index.html">Start</a></li><li><a href="spielen.html">Demo spielen</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">Über uns</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a class="cart-link" href="warenkorb.html" aria-current="page">Warenkorb <span class="count" aria-hidden="true" data-cart-count>0</span><span class="visually-hidden" data-cart-label>0 Artikel im Warenkorb</span></a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="page-head"><div class="wrap"><h1>Warenkorb &amp; Kasse</h1><p>Testkasse: Es wird nichts bezahlt und es werden keine Daten übertragen.</p></div></div>
+<section class="section">
+  <div class="wrap grid grid-2" style="align-items:start">
+    <div>
+      <h2 style="margin-top:0">Dein Warenkorb</h2>
+      <div id="cart-area"></div>
+    </div>
+    <div>
+      <div id="checkout-area">
+      <h2 style="margin-top:0">Bestellung abschließen</h2>
+      <div id="error-summary" class="error-summary" tabindex="-1" hidden>
+        <h2>Bitte korrigiere folgende Angaben:</h2>
+        <ul id="error-list"></ul>
+      </div>
+      <form id="checkout-form" class="form" novalidate>
+        <p>Felder mit <span class="req" aria-hidden="true">*</span> sind Pflichtfelder.</p>
+        <div class="field">
+          <label for="co-name">Vor- und Nachname <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="co-name" name="name" autocomplete="name" required aria-required="true">
+        </div>
+        <div class="field">
+          <label for="co-email">E-Mail-Adresse <span class="req" aria-hidden="true">*</span></label>
+          <span class="hint" id="co-email-hint">An diese Adresse senden wir deinen Download-Schlüssel und die Rechnung.</span>
+          <input type="email" id="co-email" name="email" autocomplete="email" required aria-required="true" aria-describedby="co-email-hint">
+        </div>
+        <div class="field">
+          <label for="co-land">Land <span class="req" aria-hidden="true">*</span></label>
+          <span class="hint" id="co-land-hint">Wir benötigen das Land für die korrekte Umsatzsteuer.</span>
+          <select id="co-land" name="land" autocomplete="country-name" required aria-required="true" aria-describedby="co-land-hint">
+            <option value="">Bitte wählen</option><option>Österreich</option><option>Deutschland</option><option>Schweiz</option><option>Anderes EU-Land</option><option>Anderes Land</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend>Zahlungsart (simuliert) <span class="req" aria-hidden="true">*</span></legend>
+          <div class="check"><input type="radio" name="zahlung" id="z-karte" value="Kreditkarte"><label for="z-karte">Kredit- oder Debitkarte</label></div>
+          <div class="check"><input type="radio" name="zahlung" id="z-eps" value="eps-Überweisung"><label for="z-eps">eps-Überweisung</label></div>
+          <div class="check"><input type="radio" name="zahlung" id="z-paypal" value="PayPal"><label for="z-paypal">PayPal</label></div>
+        </fieldset>
+        <fieldset>
+          <legend>Zustimmungen</legend>
+          <div class="check"><input type="checkbox" id="co-lizenz" name="lizenz" required aria-required="true"><label for="co-lizenz">Ich habe die <a href="lizenz.html">Lizenz- und Kaufbedingungen</a> gelesen und akzeptiere sie. <span class="req" aria-hidden="true">*</span></label></div>
+          <div class="check"><input type="checkbox" id="co-fagg" name="fagg" required aria-required="true"><label for="co-fagg">Ich verlange ausdrücklich, dass ihr vor Ablauf der Rücktrittsfrist mit der Bereitstellung des Downloads beginnt. Mir ist bekannt, dass ich dadurch mein Rücktrittsrecht verliere (§&nbsp;18 Abs&nbsp;1 Z&nbsp;11 FAGG). <span class="req" aria-hidden="true">*</span></label></div>
+          <div class="check"><input type="checkbox" id="co-newsletter" name="newsletter"><label for="co-newsletter">Freiwillig: Ich möchte den Newsletter (höchstens 1&times; pro Monat) per E-Mail erhalten. Abmeldung jederzeit möglich, siehe <a href="datenschutz.html#newsletter">Datenschutzerklärung</a>.</label></div>
+        </fieldset>
+        <p>Informationen zur Verarbeitung deiner Daten findest du in der <a href="datenschutz.html#bestellung">Datenschutzerklärung</a>.</p>
+        <button type="submit" class="btn btn-gold">Zahlungspflichtig bestellen</button>
+      </form>
+      </div>
+      <div id="order-success" class="success" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const area = document.getElementById("cart-area");
+  function render() {
+    const items = LW.cart.items();
+    if (!items.length) {
+      area.innerHTML = '<p>Dein Warenkorb ist leer.</p><a class="btn" href="shop.html">Zum Shop</a>';
+      return;
+    }
+    area.innerHTML = '<ul class="cart-list">' + items.map(id =>
+      `<li><span>${LW.products[id].name}<br><strong>${LW.euro(LW.products[id].price)}</strong></span><button type="button" class="linkbtn" data-remove="${id}">Entfernen<span class="visually-hidden">: ${LW.products[id].name}</span></button></li>`).join("") +
+      `</ul><p class="cart-total">Summe: ${LW.euro(LW.cart.total())}</p><p class="hint">inkl. ${LW.euro(LW.cart.total() - LW.cart.total() / 1.2)} USt (20&nbsp;%)</p>`;
+  }
+  area.addEventListener("click", e => {
+    const b = e.target.closest("[data-remove]"); if (!b) return;
+    const name = LW.products[b.dataset.remove].name;
+    LW.cart.remove(b.dataset.remove); render();
+    document.getElementById("live-region").textContent = name + " wurde entfernt.";
+    area.querySelector("button, a").focus();
+  });
+  render();
+
+  const form = document.getElementById("checkout-form");
+  const summary = document.getElementById("error-summary");
+  const list = document.getElementById("error-list");
+  function setErr(el, msg) {
+    el.setAttribute("aria-invalid", "true");
+    const id = el.id + "-err";
+    let m = document.getElementById(id);
+    if (!m) { m = document.createElement("span"); m.id = id; m.className = "error-msg"; (el.closest(".check") || el.parentNode).appendChild(m); }
+    m.textContent = msg;
+    const d = (el.getAttribute("aria-describedby") || "").split(" ").filter(x => x && x !== id);
+    d.push(id); el.setAttribute("aria-describedby", d.join(" "));
+    return `<li><a href="#${el.id}">${msg}</a></li>`;
+  }
+  function clearErr() {
+    form.querySelectorAll("[aria-invalid]").forEach(el => el.removeAttribute("aria-invalid"));
+    form.querySelectorAll(".error-msg").forEach(m => m.remove());
+  }
+  form.addEventListener("submit", e => {
+    e.preventDefault(); clearErr();
+    const errs = [];
+    if (!LW.cart.items().length) errs.push('<li><a href="shop.html">Dein Warenkorb ist leer – bitte wähle zuerst ein Produkt.</a></li>');
+    const F = form.elements, n = F["name"], em = F["email"], la = F["land"];
+    if (!n.value.trim()) errs.push(setErr(n, "Bitte gib deinen Vor- und Nachnamen ein."));
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim())) errs.push(setErr(em, "Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at."));
+    if (!la.value) errs.push(setErr(la, "Bitte wähle dein Land aus."));
+    if (!form.querySelector("[name=zahlung]:checked")) errs.push(setErr(document.getElementById("z-karte"), "Bitte wähle eine Zahlungsart."));
+    if (!F["lizenz"].checked) errs.push(setErr(F["lizenz"], "Bitte akzeptiere die Lizenz- und Kaufbedingungen."));
+    if (!F["fagg"].checked) errs.push(setErr(F["fagg"], "Bitte bestätige die sofortige Bereitstellung, damit wir den Download senden können."));
+    if (errs.length) { list.innerHTML = errs.join(""); summary.hidden = false; summary.focus(); return; }
+    summary.hidden = true;
+    const key = "LW-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "-DEMO";
+    const total = LW.euro(LW.cart.total());
+    const ok = document.getElementById("order-success");
+    ok.innerHTML = `<h2>Danke für deine (simulierte) Bestellung!</h2><p>Gesamtbetrag: <strong>${total}</strong>. In einem echten Shop würdest du jetzt eine Bestätigung an <strong>${em.value.replace(/[<>&"]/g, "")}</strong> erhalten.</p><p>Dein Beispiel-Schlüssel: <strong>${key}</strong></p><p>Es wurde nichts bezahlt und keine Daten wurden übertragen.</p><a class="btn" href="index.html">Zur Startseite</a>`;
+    document.getElementById("checkout-area").hidden = true;
+    ok.hidden = false; ok.focus();
+    LW.cart.clear(); render();
+  });
+});
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Laternwerk Studio GmbH</h2>
+        <p>Beispielgasse 12/4<br>1070 Wien, Österreich<br><a href="mailto:hallo@laternwerk.example">hallo@laternwerk.example</a></p>
+      </div>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+          <li><a href="lizenz.html">Lizenz &amp; Kaufbedingungen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+          <li><a href="medien.html">Urheberrecht &amp; Bildnachweise</a></li>
+          <li><button type="button" class="footer-btn" data-open-cookies>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <nav aria-label="Spiel">
+        <h2>Spiel</h2>
+        <ul>
+          <li><a href="spielen.html">Gratis-Demo spielen</a></li>
+          <li><a href="shop.html">Vollversion kaufen</a></li>
+          <li><a href="about.html#marken">Unsere Marken</a></li>
+          <li><a href="kontakt.html">Support &amp; Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="fineprint">© 2026 Laternwerk Studio GmbH. „Laternwerk“ und das Laternen-Logo sind Marken der Laternwerk Studio GmbH (Anmeldung beantragt).<br>
+    <strong>Studienprojekt:</strong> Diese Website entstand im Rahmen der Lehrveranstaltung „Daten- und Informatikrecht“ an der TU Wien. Das Unternehmen und alle Personen sind fiktiv. Es findet kein echter Verkauf statt und es werden keine Daten übertragen. Erstellt mit KI-Unterstützung (Claude, Anthropic) – <a href="medien.html#ki">Details</a>.</p>
+  </div>
+</footer>
+<div id="live-region" class="visually-hidden" aria-live="polite"></div>
+</body>
+</html>

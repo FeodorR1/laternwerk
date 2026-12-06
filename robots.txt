@@ -1,0 +1,15 @@
+# Laternwerk Studio – robots.txt (RFC 9309)
+# Nutzungsvorbehalt für Text- und Data-Mining gemäß § 42h Abs 6 UrhG / Art 4 Abs 3 DSM-RL:
+# Die Inhalte dieser Website dürfen nicht für das Training von KI-Modellen verwendet werden.
+User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
